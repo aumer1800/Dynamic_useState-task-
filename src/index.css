@@ -1,0 +1,48 @@
+
+.detail{
+background: linear-gradient(to right, rgba(235, 76, 235, 0.777), rgba(75, 75, 241, 0.755));
+ width: 50%;
+ text-align: center;
+ padding: 2rem;
+ margin: 40px auto;
+ border-radius: 10px;
+}
+.input_fields{
+padding: 2rem;
+display: flex;
+gap: 10px;
+}
+input{
+    margin-top: 10px;
+}
+button{
+    height: fit-content;
+    width: fit-content;
+    padding: .5rem;
+    background-color: rgb(18, 114, 248);
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+.show-detail-card{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+.card{
+    width: 20%;
+    background: linear-gradient(to right, rgba(126, 235, 76, 0.777), rgba(75, 241, 172, 0.755));
+    border: 1px solid white;
+    color: white;
+    padding: 2rem;
+    border-radius: 10px;
+}
+.main{
+    background-color: rgba(0, 0, 0, 0.316);
+    border: 1px solid white;
+    text-align: center;
+    padding: 1rem;
+    border-radius: 10px;
+}
